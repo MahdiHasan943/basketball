@@ -1,0 +1,49 @@
+.features {
+    background: var(--background);
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--glass);
+    padding: 2.5rem;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    transition: all var(--transition-fast);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: var(--surface);
+    border-color: var(--secondary);
+}
+
+.iconWrapper {
+    margin-bottom: 1.5rem;
+    color: var(--secondary);
+    background: rgba(0, 184, 212, 0.1);
+    padding: 1rem;
+    border-radius: 50%;
+    display: inline-flex;
+}
+
+.title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.description {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
