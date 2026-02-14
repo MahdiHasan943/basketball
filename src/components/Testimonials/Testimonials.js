@@ -4,24 +4,17 @@ import styles from './Testimonials.module.css';
 const testimonials = [
     {
         id: 1,
-        name: "Marcus Johnson",
-        role: "College Athlete",
-        quote: "Pure Passion Sports completely transformed my game. The coaching staff is world-class and the facilities are unmatched.",
-        image: "https://randomuser.me/api/portraits/men/32.jpg"
+        name: "Jane Doe",
+        role: "Parent",
+        quote: "Enrolling in Pure Passion Sports Academy will be one of the best decisions you will make! The coaches are passionate, knowledgeable, and really focus on skill development. Your child's confidence on the court will soar, and will make great friends too. Highly recommend!",
+        image: "https://randomuser.me/api/portraits/women/42.jpg"
     },
     {
         id: 2,
-        name: "Sarah Davis",
+        name: "Laura Tirana",
         role: "Parent",
-        quote: "My son has improved so much in just one season. The environment is supportive yet competitive. Highly recommend!",
-        image: "https://randomuser.me/api/portraits/women/44.jpg"
-    },
-    {
-        id: 3,
-        name: "David Chen",
-        role: "Pro Scout",
-        quote: "I always look at athletes coming out of this program. They are disciplined, skilled, and ready for the next level.",
-        image: "https://randomuser.me/api/portraits/men/67.jpg"
+        quote: "I have 3 boys, My oldest Zacky was always on his PC playing video games... BUT since he started with Coach Sean his whole mindset changed... Dani and Zacky have improved so much since joining... Thank you for setting him on a new path to achieve academically and to focus on his training.",
+        image: "https://randomuser.me/api/portraits/women/65.jpg"
     }
 ];
 

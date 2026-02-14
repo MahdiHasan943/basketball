@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 const Footer = () => {
     return (
-        <footer className={styles.footer}>
+        <footer className={styles.footer} id="footer">
             <div className={`container ${styles.container}`}>
                 <div className={styles.column}>
                     <Link href="/" className={styles.logo}>
@@ -36,9 +36,13 @@ const Footer = () => {
 
                 <div className={styles.column}>
                     <h3>Contact</h3>
-                    <p>123 Hoops Drive, Baller City</p>
+                    <p>1601 Park Commerce Ct, St Cloud, FL 34769</p>
                     <p>info@purepassionsports.com</p>
-                    <p>(555) 123-4567</p>
+                    <p>407.686.4666</p>
+                    <div style={{ marginTop: '1rem', fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+                        <p>Mon – Sat 9:00am – 8:00pm</p>
+                        <p>Sunday – CLOSED</p>
+                    </div>
                 </div>
             </div>
             <div className={styles.bottomBar}>

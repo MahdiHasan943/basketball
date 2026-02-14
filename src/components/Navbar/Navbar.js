@@ -28,16 +28,17 @@ const Navbar = () => {
 
                 {/* Desktop Menu */}
                 <div className={styles.desktopMenu}>
-                    <Link href="/" className={styles.navLink}>Home</Link>
-                    <Link href="/programs" className={styles.navLink}>Programs</Link>
+                    <Link href="/about" className={styles.navLink}>About</Link>
+                    <Link href="/programs" className={styles.navLink}>All Memberships</Link>
                     <Link href="/events" className={styles.navLink}>Events</Link>
-                    <Link href="/about" className={styles.navLink}>About Us</Link>
+                    <Link href="/#why-us" className={styles.navLink}>Why Us</Link>
+                    <Link href="#footer" className={styles.navLink}>Follow Us</Link>
                     <Link href="/contact" className={styles.navLink}>Contact</Link>
                 </div>
 
                 <div className={styles.authButtons}>
                     <Link href="/login" className={styles.loginBtn}>Login</Link>
-                    <Link href="/join" className={`btn btn-primary ${styles.joinBtn}`}>Join Now</Link>
+                    <Link href="/join" className={`btn btn-primary ${styles.joinBtn}`}>Get Started</Link>
                 </div>
 
                 {/* Mobile Menu Toggle */}
@@ -49,14 +50,15 @@ const Navbar = () => {
             {/* Mobile Menu */}
             {isOpen && (
                 <div className={styles.mobileMenu}>
-                    <Link href="/" className={styles.mobileLink} onClick={toggleMenu}>Home</Link>
-                    <Link href="/programs" className={styles.mobileLink} onClick={toggleMenu}>Programs</Link>
+                    <Link href="/about" className={styles.mobileLink} onClick={toggleMenu}>About</Link>
+                    <Link href="/programs" className={styles.mobileLink} onClick={toggleMenu}>All Memberships</Link>
                     <Link href="/events" className={styles.mobileLink} onClick={toggleMenu}>Events</Link>
-                    <Link href="/about" className={styles.mobileLink} onClick={toggleMenu}>About Us</Link>
+                    <Link href="/#why-us" className={styles.mobileLink} onClick={toggleMenu}>Why Us</Link>
+                    <Link href="#footer" className={styles.mobileLink} onClick={toggleMenu}>Follow Us</Link>
                     <Link href="/contact" className={styles.mobileLink} onClick={toggleMenu}>Contact</Link>
                     <div className={styles.mobileAuth}>
                         <Link href="/login" className={styles.mobileLogin}>Login</Link>
-                        <Link href="/join" className={`btn btn-primary ${styles.mobileJoin}`}>Join Now</Link>
+                        <Link href="/join" className={`btn btn-primary ${styles.mobileJoin}`}>Get Started</Link>
                     </div>
                 </div>
             )}

@@ -2,30 +2,48 @@
 export const programs = [
     {
         id: 1,
-        title: "Elite Skills Academy",
-        category: "Training",
-        description: "Master the fundamentals including shooting, dribbling, and defense.",
-        price: "$299",
+        title: "Our League",
+        category: "League",
+        description: "Our recreational developmental league. This is a one-time payment for the full session — league only. Training options are available for players who want extra skill work. No refunds for missed games or cancellations.",
+        price: "No signup fee",
         image: "https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=800&auto=format&fit=crop",
-        features: ["Expert Coaching", "Video Analysis", "Nutrition Plan"]
+        features: ["One-time payment", "Full session access", "Developmental focus"]
     },
     {
         id: 2,
-        title: "Pro Playmaker Camp",
-        category: "Camp",
-        description: "Advanced camp focused on court vision and game IQ.",
-        price: "$450",
+        title: "Elite 6-Month Training",
+        category: "Membership",
+        description: "Commit to your growth with our 6-month training membership — perfect for athletes who want consistent progress and long-term development. Enjoy full access to training sessions, facility use, and exclusive member perks.",
+        price: "$175 + tax/mo",
         image: "https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=800&auto=format&fit=crop",
-        features: ["Scouting Report", "Full Gear Kit", "Guest Pro Speakers"]
+        features: ["No signup fee", "$150 early-termination fee", "Auto-renewal"]
     },
     {
         id: 3,
-        title: "Summer League",
-        category: "League",
-        description: "Competitive 5v5 league for high school athletes.",
-        price: "$150",
+        title: "10-Visit Training Pass",
+        category: "Pass",
+        description: "Perfect for athletes who want flexibility without a long-term commitment. This pass gives you 10 visits to train, join group sessions, or access the facility — no one-on-one sessions included.",
+        price: "$130 + tax/mo",
         image: "https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=800&auto=format&fit=crop",
-        features: ["Official Stats", "Live Streaming", "Championship Rings"]
+        features: ["1 month validity", "No signup fee", "Auto-renew option"]
+    },
+    {
+        id: 4,
+        title: "1 Day Drop In",
+        category: "Drop In",
+        description: "Access All Memberships & Services for a single day.",
+        price: "$15 + Tax",
+        image: "https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?q=80&w=800&auto=format&fit=crop",
+        features: ["Full facility access", "Single day pass"]
+    },
+    {
+        id: 5,
+        title: "Unlimited Month to Month",
+        category: "Membership",
+        description: "Unlimited access to training and facility use.",
+        price: "$189.00+ Tax",
+        image: "https://images.unsplash.com/photo-1628779238951-bd5c9e3f3b97?q=80&w=800&auto=format&fit=crop",
+        features: ["Unlimited visits", "Month to month", "No long term commitment"]
     }
 ];
 

@@ -14,19 +14,19 @@ export default function ContactPage() {
                     <div className={`glass-panel ${styles.infoSection}`}>
                         <div className={styles.infoBlock}>
                             <h3 className={styles.infoTitle}>Visit Us</h3>
-                            <p className={styles.infoText}>123 Hoops Drive, Baller City, BC 90210</p>
+                            <p className={styles.infoText}>1601 Park Commerce Ct, St Cloud, FL 34769</p>
                         </div>
 
                         <div className={styles.infoBlock}>
                             <h3 className={styles.infoTitle}>Email</h3>
                             <p className={styles.infoText}>info@purepassionsports.com</p>
-                            <p className={styles.infoText}>support@purepassionsports.com</p>
                         </div>
 
                         <div className={styles.infoBlock}>
-                            <h3 className={styles.infoTitle}>Phone</h3>
-                            <p className={styles.infoText}>(555) 123-4567</p>
-                            <p className={styles.infoText}>Mon-Fri, 9am - 6pm EST</p>
+                            <h3 className={styles.infoTitle}>Phone & Hours</h3>
+                            <p className={styles.infoText}>407.686.4666</p>
+                            <p className={styles.infoText} style={{ marginTop: '0.5rem', fontSize: '0.9rem' }}>Mon – Sat 9:00am – 8:00pm</p>
+                            <p className={styles.infoText} style={{ fontSize: '0.9rem' }}>Sunday – CLOSED</p>
                         </div>
                     </div>
 
